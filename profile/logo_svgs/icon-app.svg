@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="MotorMill app icon">
+  <title>MotorMill</title>
+  <rect width="120" height="120" rx="26" fill="#0a0a0a"></rect>
+  <g transform="translate(60 60) scale(0.74) translate(-60 -63)">
+    <path d="M42 92 L42 76 L60 92 L78 76 L78 92" stroke="#ffb500" stroke-width="9" stroke-linejoin="miter" stroke-linecap="butt"></path>
+    <path d="M22 92 L22 34 L60 67.8 L98 34 L98 92" stroke="#f4f3ef" stroke-width="12" stroke-linejoin="miter" stroke-linecap="butt"></path>
+  </g>
+</svg>

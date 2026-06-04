@@ -1,0 +1,71 @@
+name: Question
+description: Ask a technical question or request guidance
+title: "[QUESTION] "
+labels:
+
+* question
+
+body:
+
+* type: markdown
+  attributes:
+  value: |
+  Use this template for technical questions, discussions, design decisions, or requests for guidance.
+
+  ```
+  If you believe you found a defect, please use one of the bug report templates instead.
+  ```
+
+* type: textarea
+  id: question
+  attributes:
+  label: Question
+  description: What would you like to know?
+  placeholder: Describe your question in as much detail as possible.
+  validations:
+  required: true
+
+* type: dropdown
+  id: area
+  attributes:
+  label: Area
+  options:
+  - Firmware
+  - Hardware
+  - Mechanical
+  - Robotics
+  - Protocols and APIS
+  - Manufacturing
+  - Documentation
+  - Infrastructure
+  - Other
+
+* type: input
+  id: project
+  attributes:
+  label: Project
+  placeholder: Humanoid, SSL, VSSS, Drone, Smart Plug...
+
+* type: textarea
+  id: background
+  attributes:
+  label: Background and Context
+  description: Provide any relevant information about the problem or situation.
+
+* type: textarea
+  id: attempted
+  attributes:
+  label: What Have You Already Tried?
+  description: Describe any troubleshooting, research, experiments, or solutions already attempted.
+
+* type: textarea
+  id: references
+  attributes:
+  label: References
+  description: Include links to documentation, issues, datasheets, repositories, articles, or related resources.
+
+* type: textarea
+  id: additional_information
+  attributes:
+  label: Additional Information
+  description: Any additional details that may help answer the question.

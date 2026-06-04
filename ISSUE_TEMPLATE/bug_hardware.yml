@@ -1,0 +1,73 @@
+name: Hardware Bug
+description: Report an electronic hardware issue
+title: "[HW BUG] "
+labels:
+
+* bug
+* hardware
+
+body:
+
+* type: dropdown
+  id: priority
+  attributes:
+  label: Priority
+  options:
+  - Low
+  - Medium
+  - High
+  - Critical
+
+* type: textarea
+  id: problem_description
+  attributes:
+  label: Describe the problem
+  description: What is happening?
+  placeholder: Describe the observed behavior.
+  validations:
+  required: true
+
+* type: textarea
+  id: expected_behavior
+  attributes:
+  label: Expected behavior
+  description: What should happen instead?
+  placeholder: Describe the expected behavior.
+
+* type: textarea
+  id: actual_behavior
+  attributes:
+  label: Actual behavior
+  description: What actually happens?
+  placeholder: Describe the actual behavior.
+
+* type: input
+  id: pcb_revision
+  attributes:
+  label: PCB Revision
+
+* type: input
+  id: schematic_version
+  attributes:
+  label: Schematic Version
+
+* type: textarea
+  id: measurements
+  attributes:
+  label: Measurements
+  placeholder: |
+
+* type: textarea
+  id: oscilloscope
+  attributes:
+  label: Oscilloscope Captures
+
+* type: textarea
+  id: photos
+  attributes:
+  label: Photos and Attachments
+
+* type: textarea
+  id: additional
+  attributes:
+  label: Additional Information

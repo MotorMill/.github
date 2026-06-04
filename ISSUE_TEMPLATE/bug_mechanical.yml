@@ -1,0 +1,67 @@
+name: Mechanical Bug
+description: Report a mechanical issue
+title: "[MECH BUG] "
+labels:
+
+* bug
+* mechanical
+
+body:
+
+* type: dropdown
+  id: priority
+  attributes:
+  label: Priority
+  options:
+  - Low
+  - Medium
+  - High
+  - Critical
+
+* type: textarea
+  id: affected_parts
+  attributes:
+  label: Affected Parts
+  
+* type: textarea
+  id: problem_description
+  attributes:
+  label: Describe the problem
+  description: What is happening?
+  placeholder: Describe the observed behavior.
+  validations:
+  required: true
+
+* type: textarea
+  id: expected_behavior
+  attributes:
+  label: Expected behavior
+  description: What should happen instead?
+  placeholder: Describe the expected behavior.
+
+* type: textarea
+  id: actual_behavior
+  attributes:
+  label: Actual behavior
+  description: What actually happens?
+  placeholder: Describe the actual behavior.
+
+* type: textarea
+  id: reproduction
+  attributes:
+  label: How to Reproduce
+
+* type: input
+  id: cad_version
+  attributes:
+  label: CAD Version
+
+* type: textarea
+  id: photos
+  attributes:
+  label: Photos and Drawings
+
+* type: textarea
+  id: additional
+  attributes:
+  label: Additional Information

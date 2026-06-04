@@ -1,0 +1,48 @@
+name: Task
+description: Internal engineering task
+title: "[TASK] "
+labels:
+
+* task
+
+body:
+* type: dropdown
+  id: priority
+  attributes:
+  label: Priority
+  options:
+  - Low
+  - Medium
+  - High
+  - Critical
+
+* type: textarea
+  id: objective
+  attributes:
+  label: Objective
+  validations:
+  required: true
+
+* type: textarea
+  id: description
+  attributes:
+  label: Description
+
+* type: textarea
+  id: acceptance
+  attributes:
+  label: Acceptance Criteria
+  placeholder: |
+  - [ ] Requirement 1
+  - [ ] Requirement 2
+  - [ ] Requirement 3
+
+* type: textarea
+  id: dependencies
+  attributes:
+  label: Dependencies
+
+* type: textarea
+  id: notes
+  attributes:
+  label: Additional Notes
